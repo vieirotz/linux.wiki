@@ -7,5 +7,6 @@ servidor de nomes de domínio no ambiente Linux utilizando a
 distribuição Ubuntu server 16.04.02 para o laboratório.
 
 Cenário:
-image::https://get.google.com/albumarchive/116461359471891544774/album/AF1QipPh3MGqNBeyfDBrCHfoiklwgh5QxgY_kNh0Ql7m[cenario]
+
+image::https://photos.app.goo.gl/MHMoz9WJwVxAbu3F7[app]
 
