@@ -1,0 +1,12 @@
+Instalação do Servidor DNS Ubuntu Server 16.04.02 LTS - FIAP - 2TRCA – 2017 - 2018
+
+Para fins didáticos este How-to foi desenvolvido pela equipe
+2TRCA para prover um guia passo a passo para elaboração e
+implementação de um projeto de instalação e configuração de um
+servidor de nomes de domínio no ambiente Linux utilizando a
+distribuição Ubuntu server 16.04.02 para o laboratório.
+
+Cenário:
+[[https://get.google.com/albumarchive/116461359471891544774/album/AF1QipPh3MGqNBeyfDBrCHfoiklwgh5QxgY_kNh0Ql7m]]
+
+
