@@ -10,8 +10,9 @@ Cenário:
 
 [[http://i63.tinypic.com/ibjkea.jpg]]
 
-SERVIDOR MASTER:
-Passo 1: Mudar o nome do Servidor.
+* SERVIDOR MASTER:
+
+**** Passo 1: Mudar o nome do Servidor.
 Para mudarmos o nome da nossa máquina podemos usar o seguinte
 comando como usuário root:
 
